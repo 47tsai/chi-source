@@ -14,12 +14,12 @@ https://ipa.chi.qzz.io
 <!-- AUTO-UPDATE-APPS:START -->
 ## Apps 更新狀態
 
-- **最近自動檢查：** 2026-12-26 00:01:29（UTC+8）
-- **最近內容更新：** 2026-12-24 00:01:32（UTC+8）
+- **最近自動檢查：** 2026-12-27 00:01:35（UTC+8）
+- **最近內容更新：** 2026-12-27 00:01:35（UTC+8）
 
 | App | 原倉庫 | 狀態 | 最新版本 | 版本日期 | 上次更新 |
 | --- | --- | --- | --- | --- | --- |
-| **[PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)** | bggRGjQaUbCoE | Unchanged | 2.2.1 | 2026-11-14 | 2026-11-14 |
+| **[PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)** | bggRGjQaUbCoE | **Updated** | 2.2.2-pre | 2026-12-26 | **2026-12-27** |
 | **[YTKACE](https://github.com/itzzace/ytkace)** | itzzace | Unchanged | 21.51.1 | 2026-12-22 | 2026-12-22 |
 | **[YouTube Music](https://github.com/927tx/IPA-Vault)** | IPA Vault | Unchanged | 9.43.2 | 2026-10-25 | 2026-10-25 |
 | **[EeveeSpotify Reincarnated](https://github.com/estrogencat/EeveeIPA)** | estrogencat | Unchanged | 9.2.10 | 2026-12-22 | 2026-12-22 |
@@ -30,5 +30,5 @@ https://ipa.chi.qzz.io
 <!-- AUTO-UPDATE-APPS:END -->
 
 <!-- AUTO-UPDATE-STATUS-TIMES:START -->
-<!-- {} -->
+<!-- {"PiliPlus": "2026-12-27 00:01:35"} -->
 <!-- AUTO-UPDATE-STATUS-TIMES:END -->
